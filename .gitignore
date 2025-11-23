@@ -1,0 +1,15 @@
+# Dataset folders
+data/
+PetImages/
+
+# Compressed datasets
+*.zip
+*.tar.gz
+*.rar
+
+# Any other large media files
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
